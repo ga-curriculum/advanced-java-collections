@@ -12,13 +12,39 @@ import "microlessons.pkl" as mls
 
 repo {
   // This name is shown in the header nav to navigate users home
-  friendlyName = "[tktk Headline]"
+  friendlyName = "Advanced Java Collections"
   // This must match the repo name as it appears on GitHub exactly
-  name = "tktk-module-name"
+  name = "advanced-java-collections"
   type = "Lesson"
 }
 
 courses {
+  new {
+    name = "jcd"
+    microlessons {
+      // Add microlessons here, in the order they should be delivered
+      mls.setup
+      mls.concepts
+      mls.hashsetClass
+	  mls.treesetClass
+	  mls.hashmapClass
+	  mls.treemapClass
+    }
+  }
+
+  new {
+    name = "jsc"
+    microlessons {
+      // Add microlessons here, in the order they should be delivered
+      mls.setup
+      mls.concepts
+      mls.hashsetClass
+	  mls.treesetClass
+	  mls.hashmapClass
+	  mls.treemapClass
+    }
+  }
+
   new {
     // Do not remove this fallback course!
     name = "fallback"
@@ -26,11 +52,10 @@ courses {
       // Add microlessons here, in the order they should be delivered
       mls.setup
       mls.concepts
-      mls.microlesson01
-      // You can make course-specific adjustments using a syntax like this:
-      (mls.microlesson02) {
-        type = "Level Up content"
-      }
+      mls.hashsetClass
+	  mls.treesetClass
+	  mls.hashmapClass
+	  mls.treemapClass
     }
   }
 }

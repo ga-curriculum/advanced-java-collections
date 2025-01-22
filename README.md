@@ -1,6 +1,6 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">[tktk Headline]</span>
+  <span class="headline">Advanced Java Collections</span>
 </h1>
 
 ## About
@@ -11,11 +11,13 @@ tktk Write a short but descriptive summary of the content in this module.
 
 | Lesson | Est. Delivery Time | Skills |
 | ------ |:------------------:| ------ |
-| [Setup](./setup/README.md)                          | -- | Set up the development environment. |
-| [Concepts](./concepts/README.md)                    | -- | tktk Skills to cover                |
-| [tktk Microlesson Name](./microlesson-01/README.md) | -- | tktk Skills to cover                |
-| [tktk Microlesson Name](./microlesson-02/README.md) | -- | tktk Skills to cover                |
-| **Total content**                                   | -- |                                     |
+| [Setup](./setup/README.md)                          | 10 min | Set up the development environment. |
+| [Hash Tables, Sets and Maps](./hash-tables-sets-and-maps/README.md)                    | 45 min | tktk Skills to cover                |
+| [HashSet Class](./hashset-class/README.md) | 30 min | tktk Skills to cover                |
+| [TreeSet Class](./treeset-class/README.md) | 30 min | tktk Skills to cover                |
+| [HashMap Class](./hashmap-class/README.md) | 30 min | tktk Skills to cover                |
+| [TreeMap Class](./treemap-class/README.md) | 30 min | tktk Skills to cover                |
+| **Total content**                                   | 2 hr 55 min |                                     |
 
 ## References
 
@@ -25,32 +27,14 @@ tktk Write a short but descriptive summary of the content in this module.
 
 ### Prerequisites
 
-- tktk
-- tktk
-- tktk
-
-### Starter code
-
-tktk If there is not a starter code repo that students will use to start this lesson, then this section and all of its content should be removed.
-
-🟢 [Starter code](https://git.generalassemb.ly/modular-curriculum-all-courses/tktk)
-
-### Solution code
-
-tktk If there is not solution code related to this module this section and all of its content should be removed.
-
-🏁 [Solution code](https://git.generalassemb.ly/modular-curriculum-all-courses/tktk)
-
-### Deployed site
-
-tktk If there is not a deployed site related to this module this section and all of its content should be removed.
-
-🌐 [Live site](https://generalassemb.ly/tktk)
+- Doubly Linked Lists in Java
+- Trees in Java
 
 ### Course landing pages
 
-- [tktk-course-acronym - tktk Course Full Name](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/tktk-module-name/canvas-landing-pages/tktk-course-acronym.html)
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/tktk-module-name/canvas-landing-pages/fallback.html)
+- [JCD - Java Career Development Program](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/advanced-java-collections/canvas-landing-pages/jcd.html)
+- [JSC - Java Short Course](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/advanced-java-collections/canvas-landing-pages/jsc.html)
+- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/advanced-java-collections/canvas-landing-pages/fallback.html)
 
 ### Resources
 
