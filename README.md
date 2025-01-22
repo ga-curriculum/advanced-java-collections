@@ -5,19 +5,19 @@
 
 ## About
 
-tktk Write a short but descriptive summary of the content in this module.
+In programming parlance, a **collection** is any data structure that contains a group of individual objects that are structurally related to each other. In OOP languages, a **framework** is a set of classes and interfaces which provide ready-to-use implementations of common data structures and/or algorithms to solve problems in a specific programming context. Thus, the **Java Collections Framework** can be considered as readymade high-performance implementations of various collection data structures (classes) along with a standard set of algorithms (methods) to manipulate them. The most commonly used classes from the Java Collections Framework are `ArrayList`, `LinkedList`, `HashSet`, `TreeSet`, `HashMap` and `TreeMap`. In this Advanced Java Collections module, we'll learn about `HashSet`, `TreeSet`, `HashMap` and `TreeMap`
 
 ## Content
 
 | Lesson | Est. Delivery Time | Skills |
 | ------ |:------------------:| ------ |
 | [Setup](./setup/README.md)                          | 10 min | Set up the development environment. |
-| [Hash Tables, Sets and Maps](./hash-tables-sets-and-maps/README.md)                    | 45 min | tktk Skills to cover                |
-| [HashSet Class](./hashset-class/README.md) | 30 min | tktk Skills to cover                |
-| [TreeSet Class](./treeset-class/README.md) | 30 min | tktk Skills to cover                |
-| [HashMap Class](./hashmap-class/README.md) | 30 min | tktk Skills to cover                |
-| [TreeMap Class](./treemap-class/README.md) | 30 min | tktk Skills to cover                |
-| **Total content**                                   | 2 hr 55 min |                                     |
+| [Concepts](./concepts/README.md)                    | 20 min | Describe sets, maps and hash tables in terms of their data structure and functioning.|
+| [`HashSet` Class](./hashset-class/README.md) | 30 min | Create and manipulate `HashSet` objects in Java.|
+| [`TreeSet` Class](./treeset-class/README.md) | 30 min | Create and manipulate `TreeSet` objects in Java.|
+| [`HashMap` Class](./hashmap-class/README.md) | 30 min | Create and manipulate `HashMap` objects in Java.|
+| [`TreeMap` Class](./treemap-class/README.md) | 30 min | Create and manipulate `TreeMap` objects in Java.|
+| **Total content**                                   | 2 hr 30 min |                                     |
 
 ## References
 
